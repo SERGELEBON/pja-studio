@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-labelledby="title">
+  <title id="title">PJA Studio emblem</title>
+  <g fill="none" stroke="#c7a65a" stroke-width="3.4" stroke-linecap="round">
+    <path d="M43 126C22 110 16 87 20 61M117 126c21-16 27-39 23-65"/>
+    <path d="M39 117l-13-2 5-12m9 2-13-4 7-11m10 3-12-7 9-9m9 3-10-10 11-7m-3 52-13 1 2-12m90 14 13-2-5-12m-9 2 13-4-7-11m-10 3 12-7-9-9m-9 3 10-10-11-7m3 52 13 1-2-12"/>
+    <path d="M58 28h44M58 132h44"/>
+  </g>
+  <text x="80" y="82" text-anchor="middle" fill="#d8bc75" font-family="Georgia,serif" font-weight="700" font-size="35" letter-spacing="2">PJA</text>
+  <text x="80" y="103" text-anchor="middle" fill="#d8bc75" font-family="Arial,sans-serif" font-size="10" font-weight="700" letter-spacing="2">STUDIO</text>
+</svg>
